@@ -1,0 +1,13 @@
+# Simulation outputs
+*.vcd
+*.fst
+*.vvp
+
+# Compiled simulation executable
+apb_slave_tb
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
